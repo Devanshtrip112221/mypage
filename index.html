@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devansh Tripathi — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+  <canvas id="star-canvas"></canvas>
+ 
+  <!-- NAV -->
+  <nav>
+    <span class="nav-logo">DT</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+ 
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="900">
+      <span class="hero-badge">Open to Internships</span>
+      <h1>Devansh Tripathi</h1>
+      <p class="hero-sub">Python & Django developer crafting full-stack apps, data pipelines, and cloud-ready systems.</p>
+      <div class="hero-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Django</span>
+        <span class="tag">Full Stack</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Data Analytics</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects →</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+ 
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="about-inner">
+      <div class="about-text" data-aos="fade-right">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">BCA Student &<br>Aspiring Developer</h2>
+        <p class="section-desc">
+          Studying Computer Applications at ITM University, Raipur with a CTIS specialization.
+          Passionate about building production-grade web apps with Django and exploring IoT, containerisation, and data analytics.
+        </p>
+      </div>
+      <div class="about-stats" data-aos="fade-left" data-aos-delay="150">
+        <div class="stat-box">
+          <div class="stat-number">4+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">3rd</div>
+          <div class="stat-label">Year BCA</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">8+</div>
+          <div class="stat-label">Tech Skills</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">∞</div>
+          <div class="stat-label">Curiosity</div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="skills-inner">
+      <div class="skills-header" data-aos="fade-up">
+        <span class="section-label">Tech Stack</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-desc">A full-stack toolkit from browser to backend, with a focus on Python and Django ecosystems.</p>
+      </div>
+ 
+      <div class="skills-grid">
+ 
+        <div class="skill-card" data-accent="blue" data-aos="flip-left">
+        
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Bootstrap</span>
+          </div>
+        </div>
+ 
+        <div class="skill-card" data-accent="purple" data-aos="flip-left" data-aos-delay="100">
+          <i class="fa-brands fa-python"></i>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">DRF</span>
+            <span class="skill-tag">Node.js</span>
+             <span class="skill-tag">API</span>
+          </div>
+        </div>
+ 
+        <div class="skill-card" data-accent="cyan" data-aos="flip-left" data-aos-delay="200">
+          
+          <h3>Database</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">SQLite</span>
+          </div>
+        </div>
+ 
+        <div class="skill-card" data-accent="green" data-aos="flip-left" data-aos-delay="300">
+          
+          <h3>Analytics & DevOps</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">Docker</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="projects-inner">
+      <div class="projects-header" data-aos="fade-up">
+        <span class="section-label">Work</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-desc">A collection of full-stack and analytics projects built for real-world problems.</p>
+      </div>
+ 
+      <div class="project-grid">
+ 
+        <!-- Featured -->
+        <div class="project-card featured" data-aos="fade-up">
+          <div class="project-info">
+            <span class="project-label">Featured Project</span>
+            <h3>Student ERP System</h3>
+            <p>A full-stack Enterprise Resource Planning web application built with Django. Handles student records, attendance, results, and role-based access control in one unified platform.</p>
+            <div class="project-tech">
+              <span class="tech-badge">Django</span>
+              <span class="tech-badge">SQLite</span>
+              <span class="tech-badge">RBAC</span>
+              <span class="tech-badge">Python</span>
+            </div>
+          </div>
+          <!-- <div class="project-visual">🏫</div> -->
+        </div>
+ 
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="project-label">Social Platform</span>
+          <h3>GauSeva</h3>
+          <p>A Node.js-based social initiative platform connecting volunteers and donors for cow welfare and rural development campaigns.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">Express</span>
+            <span class="tech-badge">MySQL</span>
+          </div>
+        </div>
+ 
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <span class="project-label">Finance Tool</span>
+          <h3>Expense Tracker</h3>
+          <p>A clean web app to log, categorise, and visualise personal income and expenses with monthly summaries and trends.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Django</span>
+            <span class="tech-badge">Chart.js</span>
+          </div>
+        </div>
+ 
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="project-label">Data Analytics</span>
+          <h3>Student Performance Analysis</h3>
+          <p>Power BI dashboard and Python pipeline to analyse academic performance patterns, identify at-risk students, and generate insight reports.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Power BI</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Pandas</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner">
+      <div data-aos="fade-up">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Open to internship opportunities, freelance projects, and collaborations.</p>
+      </div>
+      <div class="contact-card" data-aos="zoom-in" data-aos-delay="150">
+        <a href="mailto:tdevanshtripathi@gmail.com" class="contact-email">
+          📧 tdevanshtripathi@gmail.com
+        </a>
+        <div class="social-links">
+          <a href="https://github.com/Devanshtrip112221" class="social-btn">GitHub</a>
+          <a href="https://www.linkedin.com/in/devansh-tripathi-4a89222b9/" class="social-btn">LinkedIn</a>
+          <a href="./Resume3dev.pdf" class="social-btn">Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <footer>
+    <p>© 2025 Devansh Tripathi · Built with HTML, CSS & passion</p>
+  </footer>
+ 
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
